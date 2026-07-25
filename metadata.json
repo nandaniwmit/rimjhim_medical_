@@ -1,0 +1,8 @@
+{
+  "name": "Rimjhim Medical",
+  "description": "Your trusted medical store for genuine medicines, healthcare products, baby care, personal care, and daily medical essentials in Gaya, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

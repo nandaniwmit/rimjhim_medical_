@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-green: #0A8F6A;
+  --color-medical-green-dark: #076d50;
+  --color-medical-green-light: #e6f7f2;
+}
+
+/* Elegant Editorial Aesthetic Custom Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(10, 143, 106, 0.04);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.accent-pill {
+  background-color: #0A8F6A;
+  color: #ffffff;
+  border-radius: 9999px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Base Headings & Typographic Scaling */
+.editorial-heading {
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+/* Scrollbar and custom elegant focus states */
+::selection {
+  background-color: rgba(10, 143, 106, 0.15);
+  color: #0A8F6A;
+}

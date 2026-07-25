@@ -1,0 +1,212 @@
+[
+  {
+    "id": "med-001",
+    "name": "Paracetamol 650mg (Dolo)",
+    "brand": "Micro Labs Ltd",
+    "mrp": 30.50,
+    "availableQty": 120,
+    "expiry": "2027-12-31",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-002",
+    "name": "Amoxicillin 500mg (Novamox)",
+    "brand": "Cipla",
+    "mrp": 114.20,
+    "availableQty": 45,
+    "expiry": "2026-09-30",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-003",
+    "name": "Metformin 500mg (Glycomet)",
+    "brand": "USV Pvt Ltd",
+    "mrp": 25.00,
+    "availableQty": 5,
+    "expiry": "2027-05-15",
+    "status": "Limited Stock",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-004",
+    "name": "Atorvastatin 10mg (Lipvas)",
+    "brand": "Cipla",
+    "mrp": 84.50,
+    "availableQty": 80,
+    "expiry": "2028-01-20",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-005",
+    "name": "Azithromycin 500mg (Azee)",
+    "brand": "Cipla",
+    "mrp": 119.00,
+    "availableQty": 0,
+    "expiry": "2026-11-30",
+    "status": "Out of Stock",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-006",
+    "name": "Pantoprazole 40mg (Pan-40)",
+    "brand": "Alkem Laboratories",
+    "mrp": 155.00,
+    "availableQty": 150,
+    "expiry": "2027-08-10",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-007",
+    "name": "Cetirizine 10mg (Okacet)",
+    "brand": "Cipla",
+    "mrp": 18.00,
+    "availableQty": 95,
+    "expiry": "2027-03-25",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-008",
+    "name": "Montelukast & Levocetirizine (Montair LC)",
+    "brand": "Cipla",
+    "mrp": 230.00,
+    "availableQty": 3,
+    "expiry": "2026-10-15",
+    "status": "Limited Stock",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-009",
+    "name": "Multivitamin Capsules (Zincovit)",
+    "brand": "Apex Laboratories",
+    "mrp": 110.00,
+    "availableQty": 200,
+    "expiry": "2027-06-30",
+    "status": "Available",
+    "category": "Supplements"
+  },
+  {
+    "id": "med-010",
+    "name": "Vitamin D3 60k IU (Calcirol)",
+    "brand": "Cadila Pharmaceuticals",
+    "mrp": 45.00,
+    "availableQty": 60,
+    "expiry": "2027-02-28",
+    "status": "Available",
+    "category": "Supplements"
+  },
+  {
+    "id": "med-011",
+    "name": "Oral Rehydration Salts (ORS Lyt)",
+    "brand": "FDC Ltd",
+    "mrp": 21.50,
+    "availableQty": 350,
+    "expiry": "2028-04-12",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-012",
+    "name": "Amlodipine 5mg (Amlong)",
+    "brand": "Micro Labs Ltd",
+    "mrp": 22.00,
+    "availableQty": 75,
+    "expiry": "2027-09-15",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-013",
+    "name": "Digene Antacid Liquid (Mint)",
+    "brand": "Abbott India Ltd",
+    "mrp": 160.00,
+    "availableQty": 40,
+    "expiry": "2027-10-31",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-014",
+    "name": "Baby Diapers - Large 32s (Huggies)",
+    "brand": "Kimberly-Clark",
+    "mrp": 499.00,
+    "availableQty": 25,
+    "expiry": "2029-05-01",
+    "status": "Available",
+    "category": "Baby Care"
+  },
+  {
+    "id": "med-015",
+    "name": "Lactogen Stage 1 (Infant Formula)",
+    "brand": "Nestle",
+    "mrp": 450.00,
+    "availableQty": 2,
+    "expiry": "2026-08-20",
+    "status": "Limited Stock",
+    "category": "Baby Care"
+  },
+  {
+    "id": "med-016",
+    "name": "Nivea Soft Cream 100ml",
+    "brand": "Nivea",
+    "mrp": 190.00,
+    "availableQty": 35,
+    "expiry": "2028-03-31",
+    "status": "Available",
+    "category": "Personal Care"
+  },
+  {
+    "id": "med-017",
+    "name": "Digital Thermometer (Dr. Trust)",
+    "brand": "Dr. Trust",
+    "mrp": 299.00,
+    "availableQty": 18,
+    "expiry": "2031-12-31",
+    "status": "Available",
+    "category": "Health Devices"
+  },
+  {
+    "id": "med-018",
+    "name": "Blood Pressure Monitor (Omron HEM 7120)",
+    "brand": "Omron",
+    "mrp": 2450.00,
+    "availableQty": 0,
+    "expiry": "2030-01-01",
+    "status": "Out of Stock",
+    "category": "Health Devices"
+  },
+  {
+    "id": "med-019",
+    "name": "Vaporub 50g (Vicks)",
+    "brand": "Procter & Gamble",
+    "mrp": 165.00,
+    "availableQty": 120,
+    "expiry": "2028-06-30",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-020",
+    "name": "Surgical Face Masks 3-Ply (Pack of 50)",
+    "brand": "Rimjhim Surgical",
+    "mrp": 150.00,
+    "availableQty": 500,
+    "expiry": "2031-04-15",
+    "status": "Available",
+    "category": "Medical Equipment"
+  },
+  {
+    "id": "med-021",
+    "name": "Adhesive Bandages (Band-Aid)",
+    "brand": "Johnson & Johnson",
+    "mrp": 20.00,
+    "availableQty": 400,
+    "expiry": "2029-09-30",
+    "status": "Available",
+    "category": "OTC Medicines"
+  }
+]
