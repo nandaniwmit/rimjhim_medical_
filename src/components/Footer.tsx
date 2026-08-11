@@ -253,18 +253,10 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center gap-1.5">
-          <span>Developed with</span>
+          <span>Developed </span>
           <Heart className="w-3 h-3 text-rose-500 fill-rose-500" />
           <span>by</span>
-          <a 
-            href="https://main.webmakerit.com" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="text-medical-green hover:text-medical-green-dark font-bold flex items-center gap-1 group"
-          >
-            WMIT
-            <ExternalLink className="w-3 h-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </a>
+         <a href="#" className="wmit-popup-trigger hover:text-white underline transition-colors" target="_blank" rel="noopener noreferrer"> by WMIT</a>
         </div>
       </div>
     </footer>
